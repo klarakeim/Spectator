@@ -1,9 +1,9 @@
 # Copyright notice
 
-**Spectator** © 2026 Klara Keim, PhD ([@keimbio](https://github.com/keimbio)). All rights reserved.
+**Spectator** © 2026 Klara Keim, PhD ([@klarakeim](https://github.com/klarakeim)). All rights reserved.
 
-- Original repository: https://github.com/keimbio/Spectator
-- Official app: https://keimbio.github.io/Spectator/
+- Original repository: https://github.com/klarakeim/Spectator
+- Official app: https://klarakeim.github.io/Spectator/
 
 From version 3.3.0 onward, Spectator is **source-available, not open source**. The full terms are in [`LICENSE`](LICENSE). Versions 3.2.1 and earlier were released under the MIT License, and copies of those versions stay under MIT.
 
@@ -20,6 +20,6 @@ From version 3.3.0 onward, Spectator is **source-available, not open source**. T
 - selling Spectator or bundling it into another product
 - removing the copyright and credit notices, or presenting Spectator as your own work
 
-To ask for permission, or to report a copy that breaks these terms, open an issue at https://github.com/keimbio/Spectator/issues.
+To ask for permission, or to report a copy that breaks these terms, open an issue at https://github.com/klarakeim/Spectator/issues.
 
 *Third-party material in Spectator keeps its own licenses. See [`CREDITS.md`](CREDITS.md).*
