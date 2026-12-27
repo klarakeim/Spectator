@@ -2,7 +2,7 @@
    Spectator: client-side Procreate & Photoshop brush previewer
    Copyright (c) 2026 Klara Keim. All rights reserved. See LICENSE.
    ========================================================================== */
-const REPO_URL = "https://github.com/keimbio/Spectator";
+const REPO_URL = "https://github.com/klarakeim/Spectator";
 const APP_VERSION = "v4.0.0";
 
 /* =============================================================================
