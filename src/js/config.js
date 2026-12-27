@@ -3,7 +3,7 @@
    Copyright (c) 2026 Klara Keim. All rights reserved. See LICENSE.
    ========================================================================== */
 const REPO_URL = "https://github.com/klarakeim/Spectator";
-const APP_VERSION = "v4.0.0";
+const APP_VERSION = "v4.0.1";
 
 /* =============================================================================
    BACKGROUND PRESETS: add your own images here.
