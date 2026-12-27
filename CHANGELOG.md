@@ -3,6 +3,15 @@
 All notable changes to Spectator are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/); versioning follows [SemVer](https://semver.org/).
 
+## [4.0.1] - 2026-12-27
+### <u>Notice:</u> Creator Username Changed
+- The creator username has changed from *@keimbio* to ***`@klarakeim`***
+
+### Changed
+- **Files Updated.** All files in the v4.0.1 release and source documents now reflect the username change to ***`@klarakeim`*** from ***`@keimbio`***
+
+
+
 ## [4.0.0] - 2026-10-26
 
 ### Added
