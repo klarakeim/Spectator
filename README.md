@@ -3,7 +3,7 @@
 A client-side previewer, inspector and exporter for Procreate (`.brush`, `.brushset`) and
 Photoshop (`.abr`) brushes. Everything runs in your browser, and your files are never uploaded.
 
-**Use it:** https://keimbio.github.io/Spectator/. `INSTRUCTIONS.md` has a step-by-step guide.
+**Use it:** https://klarakeim.github.io/Spectator/. `INSTRUCTIONS.md` has a step-by-step guide.
 
 ## Features
 
@@ -71,7 +71,7 @@ The build requires Python 3. Node.js is optional and adds a JavaScript syntax ch
 Settings live in `localStorage`, and an uploaded background image lives in IndexedDB.
 
 ## Copyright & reuse
-© 2026 Klara Keim ([@keimbio](https://github.com/keimbio)). All rights reserved.
+© 2026 Klara Keim ([@klarakeim](https://github.com/klarakeim)). All rights reserved.
 From v3.3.0 onward, Spectator is **source-available**, not open source. You may use the app,
 read the code, and **fork this repository on GitHub**. Re-uploading, re-hosting or
 redistributing it needs written permission. See [`LICENSE`](LICENSE) and [`NOTICE.md`](NOTICE.md).
