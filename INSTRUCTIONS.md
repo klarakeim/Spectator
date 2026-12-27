@@ -4,7 +4,7 @@ You don't need any coding experience. Everything runs in your web browser, and y
 
 ## 1. Open Spectator
 
-- **Online:** go to https://keimbio.github.io/Spectator/
+- **Online:** go to https://klarakeim.github.io/Spectator/
 - **On your own computer:** keep the whole Spectator folder together (`index.html` plus the `lib`, `fonts` and `assets` folders), then double-click `index.html`. It works without internet.
 
 ## 2. Load brushes
@@ -95,7 +95,7 @@ All edits happen in the `src` folder. When you're done, rebuild `index.html` (st
 
 1. On GitHub, open the **Spectator** repository and click **Add file → Upload files**.
 2. Drag in everything from your Spectator folder, including the `lib`, `fonts`, `assets` and `src` folders and `build.py`. Then click **Commit changes**.
-3. GitHub Pages republishes automatically. Wait about a minute, then reload https://keimbio.github.io/Spectator/.
+3. GitHub Pages republishes automatically. Wait about a minute, then reload https://klarakeim.github.io/Spectator/.
 
 ## Troubleshooting
 
